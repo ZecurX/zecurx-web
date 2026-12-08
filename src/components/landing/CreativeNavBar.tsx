@@ -148,12 +148,12 @@ const navData = {
       },
       {
         title: "Colloquium",
-        href: "https://academy.zecurx.com/colloquium",
+        href: "https://academy.zecurx.com",
         desc: "Expert talks, ideas, and discussions",
       },
       {
         title: "Verify Certificate",
-        href: "https://academy.zecurx.com/verify",
+        href: "https://academy.zecurx.com",
         desc: "Verify authentic ZecurX certifications",
       },
     ],
