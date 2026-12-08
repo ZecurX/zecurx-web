@@ -51,6 +51,7 @@ const iconMap: Record<string, React.ElementType> = {
   "Certified Courses": Award,
   Colloquium: Users,
   "Verify Certificate": CheckCircle2,
+  Seminars: Users,
 };
 
 const navData = {
@@ -155,6 +156,11 @@ const navData = {
         title: "Verify Certificate",
         href: "https://academy.zecurx.com",
         desc: "Verify authentic ZecurX certifications",
+      },
+      {
+        title: "Seminars",
+        href: "/resources/seminars",
+        desc: "Live workshops & events",
       },
     ],
   },
