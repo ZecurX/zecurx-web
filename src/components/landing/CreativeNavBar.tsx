@@ -161,7 +161,7 @@ const navData = {
       },
       {
         title: "My Certificates",
-        href: "https://academy.zecurx.com/#/wallet",
+        href: "https://academy.zecurx.com/#/my-certificates",
         desc: "Access your private certificate wallet",
       },
       {
