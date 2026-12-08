@@ -21,6 +21,8 @@ import {
   Briefcase,
   GraduationCap,
   Users,
+  Award,
+  CheckCircle2,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "motion/react";
@@ -45,9 +47,10 @@ const iconMap: Record<string, React.ElementType> = {
   "Case Studies": Briefcase,
   LMS: GraduationCap,
   CTF: Shield,
-  // Academy
-  Training: GraduationCap,
-  Seminars: Users,
+  // Certification Courses
+  "Certified Courses": Award,
+  Colloquium: Users,
+  "Verify Certificate": CheckCircle2,
 };
 
 const navData = {
@@ -132,21 +135,26 @@ const navData = {
       },
     ],
   },
-  academy: {
-    label: "Academy",
-    href: "/academy",
+  certificationCourses: {
+    label: "Certification Courses",
+    href: "https://academy.zecurx.com",
     description: "Certified security training",
-    featuredCta: "Explore Academy",
+    featuredCta: "Explore Certification Courses",
     items: [
       {
-        title: "Training",
-        href: "/academy#courses",
-        desc: "Certified security training programs",
+        title: "Certified Courses",
+        href: "https://academy.zecurx.com",
+        desc: "Career-ready certification programs",
       },
       {
-        title: "Seminars",
-        href: "/resources/seminars",
-        desc: "Live workshops & events",
+        title: "Colloquium",
+        href: "https://academy.zecurx.com/colloquium",
+        desc: "Expert talks, ideas, and discussions",
+      },
+      {
+        title: "Verify Certificate",
+        href: "https://academy.zecurx.com/verify",
+        desc: "Verify authentic ZecurX certifications",
       },
     ],
   },
