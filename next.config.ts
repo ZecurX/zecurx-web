@@ -4,6 +4,18 @@ const isDev = process.env.NODE_ENV !== "production";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  redirects: async () => [
+    {
+      source: "/academy",
+      destination: "https://academy.zecurx.com",
+      permanent: false,
+    },
+    {
+      source: "/academy/:path*",
+      destination: "https://academy.zecurx.com/:path*",
+      permanent: false,
+    },
+  ],
   headers: async () => [
     {
       source: "/:path*",
