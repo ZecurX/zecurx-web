@@ -23,6 +23,7 @@ import {
   Users,
   Award,
   CheckCircle2,
+  FolderCheck,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "motion/react";
@@ -51,6 +52,7 @@ const iconMap: Record<string, React.ElementType> = {
   "Certified Courses": Award,
   Colloquium: Users,
   "Verify Certificate": CheckCircle2,
+  "My Certificates": FolderCheck,
   Seminars: Users,
 };
 
@@ -144,18 +146,23 @@ const navData = {
     items: [
       {
         title: "Certified Courses",
-        href: "https://academy.zecurx.com",
+        href: "https://academy.zecurx.com/#courses",
         desc: "Career-ready certification programs",
       },
       {
         title: "Colloquium",
-        href: "https://academy.zecurx.com",
+        href: "https://academy.zecurx.com/#colloquium",
         desc: "Expert talks, ideas, and discussions",
       },
       {
         title: "Verify Certificate",
-        href: "https://academy.zecurx.com",
+        href: "https://academy.zecurx.com/#/verify",
         desc: "Verify authentic ZecurX certifications",
+      },
+      {
+        title: "My Certificates",
+        href: "https://academy.zecurx.com/#/wallet",
+        desc: "Access your private certificate wallet",
       },
       {
         title: "Seminars",
@@ -345,7 +352,6 @@ export default function CreativeNavBar({
                   </div>
                   <div className="col-span-12 md:col-span-8 p-4 grid grid-cols-1 sm:grid-cols-2 gap-1.5">
                     {active.items.map((item) => {
-                      // 1. Get the specific icon from your iconMap
                       const IconComponent = iconMap[item.title];
 
                       return (
@@ -356,7 +362,6 @@ export default function CreativeNavBar({
                           className="group flex items-start gap-3 rounded-2xl p-3 transition-colors hover:bg-white/90"
                         >
                           <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#EEF0FE] group-hover:bg-[#5B6EF5] transition-colors text-[#5B6EF5] group-hover:text-white">
-                            {/* 2. Render the Lucide icon if it exists, otherwise fallback to a default */}
                             {IconComponent ? (
                               <IconComponent size={18} />
                             ) : (
