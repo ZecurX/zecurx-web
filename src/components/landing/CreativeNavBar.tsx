@@ -140,28 +140,28 @@ const navData = {
   },
   certificationCourses: {
     label: "Certification Courses",
-    href: "https://academy.zecurx.com",
+    href: "/academy",
     description: "Certified security training",
     featuredCta: "Explore Certification Courses",
     items: [
       {
         title: "Certified Courses",
-        href: "https://academy.zecurx.com/#courses",
+        href: "/academy/courses",
         desc: "Career-ready certification programs",
       },
       {
         title: "Colloquium",
-        href: "https://academy.zecurx.com/#colloquium",
+        href: "/academy/colloquium",
         desc: "Expert talks, ideas, and discussions",
       },
       {
         title: "Verify Certificate",
-        href: "https://academy.zecurx.com/#/verify",
+        href: "/academy/verify",
         desc: "Verify authentic ZecurX certifications",
       },
       {
         title: "My Certificates",
-        href: "https://academy.zecurx.com/#/my-certificates",
+        href: "/academy/my-certificates",
         desc: "Access your private certificate wallet",
       },
       {
