@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/academy",
+      "destination": "https://academy.zecurx.com/"
+    },
+    {
+      "source": "/academy/:path*",
+      "destination": "https://academy.zecurx.com/:path*"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "https://academy.zecurx.com/assets/:path*"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://academy.zecurx.com/api/:path*"
+    }
+  ]
+}
