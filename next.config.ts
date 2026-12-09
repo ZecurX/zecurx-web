@@ -16,28 +16,38 @@ const nextConfig: NextConfig = {
       permanent: false,
     },
   ],
-  rewrites: async () => [
-    {
-      source: "/resources/certified-courses",
-      destination: "https://academy.zecurx.com/",
-    },
-    {
-      source: "/resources/colloquium",
-      destination: "https://academy.zecurx.com/",
-    },
-    {
-      source: "/resources/verify-certificate",
-      destination: "https://academy.zecurx.com/",
-    },
-    {
-      source: "/resources/my-certificates",
-      destination: "https://academy.zecurx.com/",
-    },
-    {
-      source: "/assets/:path*",
-      destination: "https://academy.zecurx.com/assets/:path*",
-    },
-  ],
+  rewrites: async () => ({
+    afterFiles: [
+      {
+        source: "/resources/certified-courses",
+        destination: "https://academy.zecurx.com/",
+      },
+      {
+        source: "/resources/colloquium",
+        destination: "https://academy.zecurx.com/",
+      },
+      {
+        source: "/resources/verify-certificate",
+        destination: "https://academy.zecurx.com/",
+      },
+      {
+        source: "/resources/my-certificates",
+        destination: "https://academy.zecurx.com/",
+      },
+      {
+        source: "/assets/:path*",
+        destination: "https://academy.zecurx.com/assets/:path*",
+      },
+    ],
+    // Only used when zecurx.com has no matching route of its own,
+    // so your existing /api routes (shop, payments, etc.) are not affected.
+    fallback: [
+      {
+        source: "/api/:path*",
+        destination: "https://academy.zecurx.com/api/:path*",
+      },
+    ],
+  }),
   headers: async () => [
     {
       source: "/:path*",
