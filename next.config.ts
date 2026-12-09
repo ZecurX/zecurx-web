@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
       permanent: false,
     },
   ],
+  rewrites: async () => [
+    {
+      source: "/resources/certified-courses",
+      destination: "https://academy.zecurx.com/",
+    },
+    {
+      source: "/resources/colloquium",
+      destination: "https://academy.zecurx.com/",
+    },
+  ],
   headers: async () => [
     {
       source: "/:path*",
