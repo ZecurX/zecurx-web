@@ -39,12 +39,15 @@ const nextConfig: NextConfig = {
         destination: "https://academy.zecurx.com/assets/:path*",
       },
     ],
-    // Only used when zecurx.com has no matching route of its own,
-    // so your existing /api routes (shop, payments, etc.) are not affected.
+    // Only used when zecurx.com has no matching route/file of its own.
     fallback: [
       {
         source: "/api/:path*",
         destination: "https://academy.zecurx.com/api/:path*",
+      },
+      {
+        source: "/templates/:path*",
+        destination: "https://academy.zecurx.com/templates/:path*",
       },
     ],
   }),
