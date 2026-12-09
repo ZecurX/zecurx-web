@@ -26,6 +26,14 @@ const nextConfig: NextConfig = {
       destination: "https://academy.zecurx.com/",
     },
     {
+      source: "/resources/verify-certificate",
+      destination: "https://academy.zecurx.com/",
+    },
+    {
+      source: "/resources/my-certificates",
+      destination: "https://academy.zecurx.com/",
+    },
+    {
       source: "/assets/:path*",
       destination: "https://academy.zecurx.com/assets/:path*",
     },
