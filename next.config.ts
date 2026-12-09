@@ -25,6 +25,10 @@ const nextConfig: NextConfig = {
       source: "/resources/colloquium",
       destination: "https://academy.zecurx.com/",
     },
+    {
+      source: "/assets/:path*",
+      destination: "https://academy.zecurx.com/assets/:path*",
+    },
   ],
   headers: async () => [
     {
