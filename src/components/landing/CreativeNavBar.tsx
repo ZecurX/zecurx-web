@@ -156,12 +156,12 @@ const navData = {
       },
       {
         title: "Verify Certificate",
-        href: "https://academy.zecurx.com/#/verify",
+        href: "/resources/verify-certificate#/verify",
         desc: "Verify authentic ZecurX certifications",
       },
       {
         title: "My Certificates",
-        href: "https://academy.zecurx.com/#/my-certificates",
+        href: "/resources/my-certificates#/my-certificates",
         desc: "Access your private certificate wallet",
       },
       {
