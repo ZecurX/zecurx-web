@@ -146,12 +146,12 @@ const navData = {
     items: [
       {
         title: "Certified Courses",
-        href: "https://academy.zecurx.com/#courses",
+        href: "/resources/certified-courses",
         desc: "Career-ready certification programs",
       },
       {
         title: "Colloquium",
-        href: "https://academy.zecurx.com/#colloquium",
+        href: "/resources/colloquium",
         desc: "Expert talks, ideas, and discussions",
       },
       {
