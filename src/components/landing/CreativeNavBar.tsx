@@ -140,13 +140,13 @@ const navData = {
   },
   certificationCourses: {
     label: "Certification Courses",
-    href: "https://academy.zecurx.com",
+    href: "/academy",
     description: "Certified security training",
     featuredCta: "Explore Certification Courses",
     items: [
       {
         title: "Certified Courses",
-        href: "https://academy.zecurx.com/#courses",
+        href: "/academy#courses",
         desc: "Career-ready certification programs",
       },
       {
