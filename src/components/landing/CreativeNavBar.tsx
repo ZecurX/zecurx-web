@@ -146,12 +146,12 @@ const navData = {
     items: [
       {
         title: "Certified Courses",
-        href: "/resources/certified-courses",
+        href: "/resources/certified-courses#courses",
         desc: "Career-ready certification programs",
       },
       {
         title: "Colloquium",
-        href: "/resources/colloquium",
+        href: "/resources/colloquium#colloquium",
         desc: "Expert talks, ideas, and discussions",
       },
       {
